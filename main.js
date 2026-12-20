@@ -1,5 +1,5 @@
 /* Shared nav, footer, theme. To add a page, add one line to PAGES. */
-const PAGES=[["index.html","Home"],["assessment.html","Assessment"],["roadmap.html","Roadmap"],["learn.html","Learn"],["calculators.html","Tools"],["sql.html","SQL Practice"],["cases.html","Cases"],["career.html","Career"],["resources.html","Resources"],["about.html","About"],["feedback.html","Feedback"]];
+const PAGES=[["index.html","Home"],["assessment.html","Assessment"],["roadmap.html","Roadmap"],["learn.html","Learn"],["calculators.html","Tools"],["sql.html","SQL Practice"],["cases.html","Cases"],["resources.html","Resources"],["feedback.html","Feedback"]];
 // Next pages to add here: sql, statistics, cases, interview, visualization.
 const store={get(k,d){try{return JSON.parse(localStorage.getItem("aiq_"+k))??d}catch(e){return d}},
 set(k,v){try{localStorage.setItem("aiq_"+k,JSON.stringify(v))}catch(e){}},
