@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Add: Sitemap: https://USERNAME.github.io/REPO/sitemap.xml
