@@ -1,6 +1,6 @@
 /* Posts to CONFIG.formAction (Formspree-style JSON endpoint). If empty, nothing is sent and the page says so. */
 const f=document.getElementById("fb"),err=document.getElementById("ferr"),msg=document.getElementById("fmsg");
-document.getElementById("stars").innerHTML=[1,2,3,4,5].map(n=>`<label class="opt" style="display:inline-flex;margin-right:14px"><input type="radio" name="rating" value="${n}"> ${n}</label>`).join("");
+document.getElementById("stars").innerHTML=[1,2,3,4,5].map(n=>`<label class="opt" style="display:inline-flex;margin:0 18px 0 0"><input type="radio" name="rating" value="${n}"> ${n}</label>`).join("");
 f.addEventListener("submit",async e=>{e.preventDefault();err.textContent="";msg.hidden=true;
  const need=[["rating","an overall rating"],["usefulness","how useful it was"],["most_useful","the most useful feature"],["use_again","whether you would use it again"],["recommend","whether you would recommend it"],["user_category","your category"]];
  for(const[n,l]of need){if(!f.elements[n].value){err.textContent=`Please choose ${l}.`;return}}
