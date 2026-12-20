@@ -1,0 +1,2 @@
+const L=[["visitors","Website visitors"],["assessments","Assessment completions"],["calculatorUses","Calculator uses"],["sqlAttempts","SQL challenges attempted"],["feedbackResponses","Feedback responses"],["avgRating","Average rating (out of 5)"],["repeatUsers","Repeat users"],["versions","Website versions"]];
+document.getElementById("tiles").innerHTML=L.map(([k,l])=>{const v=CONFIG.metrics[k];return`<div class="card tile"><div class="${v==null?"pending":"big"}">${v==null?"Data collection pending":v}</div><div class="muted">${l}</div></div>`}).join("");

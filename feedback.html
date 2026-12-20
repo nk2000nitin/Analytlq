@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feedback | AnalytIQ</title><meta name="description" content="Rate AnalytIQ and tell us what to improve. Takes about two minutes."><meta property="og:title" content="Feedback | AnalytIQ"><meta property="og:type" content="website">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css"></head><body><main id="main" class="section"><div class="wrap page">
+<h1>Feedback</h1><p class="muted">Your answers shape the next version. Please do not include personal details.</p>
+<form id="fb" novalidate>
+<fieldset class="q"><legend>Overall rating (1 = poor, 5 = excellent)</legend><div id="stars"></div></fieldset>
+<label for="useful">How useful was AnalytIQ?</label><select id="useful" name="usefulness"><option value="">Choose</option><option>Very useful</option><option>Somewhat useful</option><option>Not very useful</option><option>Not useful</option></select>
+<label for="best">Most useful feature</label><select id="best" name="most_useful"><option value="">Choose</option><option>Skill assessment</option><option>Roadmap</option><option>Business calculators</option><option>Other</option></select>
+<label for="fix">Feature that needs most improvement</label><select id="fix" name="needs_improvement"><option value="">Choose</option><option>Skill assessment</option><option>Roadmap</option><option>Business calculators</option><option>Design or navigation</option><option>Other</option></select>
+<label for="again">Would you use AnalytIQ again?</label><select id="again" name="use_again"><option value="">Choose</option><option>Yes</option><option>Maybe</option><option>No</option></select>
+<label for="rec">Would you recommend it?</label><select id="rec" name="recommend"><option value="">Choose</option><option>Yes</option><option>Maybe</option><option>No</option></select>
+<label for="who">You are a</label><select id="who" name="user_category"><option value="">Choose</option><option>MBA Student</option><option>Business Analytics Student</option><option>Other Student</option><option>Working Professional</option><option>Other</option></select>
+<label for="add">What should be added?</label><textarea id="add" name="suggestions"></textarea>
+<p class="err" id="ferr" role="alert"></p><button class="btn" type="submit">Send feedback</button></form><div class="msg" id="fmsg" hidden aria-live="polite"></div>
+</div></main><script src="config.js"></script><script src="main.js"></script><script src="feedback.js"></script></body></html>
