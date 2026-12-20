@@ -64,3 +64,6 @@ pre{background:var(--bg);border:1px solid var(--border);border-radius:8px;paddin
 details{margin:8px 0;border:1px solid var(--border);border-radius:8px}summary{cursor:pointer;padding:10px 12px;font-weight:600}.dbody{padding:0 12px 10px}
 code{background:var(--bg);padding:1px 5px;border-radius:4px}a.card{display:block;text-decoration:none;color:var(--text)}a.card:hover{border-color:var(--blue)}
 @media(max-width:1100px){#menuBtn{display:block}.nav ul{display:none;position:absolute;top:60px;left:0;right:0;flex-direction:column;background:var(--surface);padding:10px 20px;border-bottom:1px solid var(--border)}.nav ul.open{display:flex}}
+/* Fixes */
+.nav ul a,#themeBtn,#menuBtn{white-space:nowrap}.nav ul a{padding:8px 9px;font-size:.9rem}
+.q .opt{margin:2px 0}
